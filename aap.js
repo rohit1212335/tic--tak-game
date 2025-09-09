@@ -33,9 +33,11 @@ cells.forEach(cell => {  // Add click event listener to each cell
 
         if(turnO){
             cell.innerText = "O";
+            cell.style.color = "#e41e5a";
         turnO = false; //  o ke bad  flase ho jayga//
         } else {
             cell.innerText = "X";
+            cell.style.color = "#191913";
             turnO = true;  // x ke bad true ho jayga//
         }
     cell.ariaDisabled = true; // ek bar click karne ke bad disable ho jayga//    
@@ -62,7 +64,7 @@ let enableCells = () => { // sabhi cells ko enable karne ke liye function//
 };
 
 let showwinner = (winner) => { // winner show karne ke liye function//
-    messageText.innerText = `Player ${winner} wins!`;
+    messageText.innerText = `Congratulations! Player ${winner} wins!`; // show the winner message
     messageContainer.classList.remove('hide'); // show the message container
 };
 
